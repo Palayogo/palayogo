@@ -1,9 +1,5 @@
-# Hey👋, We are palayogo. a group that make games and apps 👾.
+# Hey👋, We are Palayogo. Currently experimenting with IT 👾.
 
-## Our devs are good at :
+### Currently working on:
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,robloxstudio,html,js,ts,cs,vue,nuxt,windows,linux,go,discord,net,lua,nginx)](https://skillicons.dev)
-
-## And also code in :
-
-[![My Skills](https://skillicons.dev/icons?i=css,cpp,c,py,bash,qt)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=linux,raspberrypi,vue,nuxt,npm,bash,go,lua,nginx,vscodium,)](https://skillicons.dev/)
